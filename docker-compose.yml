@@ -1,0 +1,1 @@
+services:\n  autopurge:\n    build: .\n    restart: unless-stopped\n    env_file: .env\n    ports:\n      - "8000:8000"\n    volumes:\n      - autopurge_data:/data\nvolumes:\n  autopurge_data:\n
